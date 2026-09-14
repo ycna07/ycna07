@@ -1,6 +1,6 @@
 ## Hi there 👋
 [![ycna07's GitHub stats](https://github-stats-extended.vercel.app/api?username=ycna07)](https://github.com/stats-organization/github-stats-extended)
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=ycna07)](https://github.com/stats-organization/github-stats-extended)
 
 
 <!--

@@ -1,4 +1,7 @@
 ## Hi there 👋
+[![ycna07's GitHub stats](https://github-stats-extended.vercel.app/api?username=ycna07)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+
 
 <!--
 **ycna07/ycna07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
